@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Korkmaz — Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <span class="nav-logo">MK<span class="accent">.</span></span>
+    <div class="nav-links">
+      <a href="#about"   data-tr="Hakkımda"   data-en="About">About</a>
+      <a href="#skills"  data-tr="Beceriler"  data-en="Skills">Skills</a>
+      <a href="#experience" data-tr="Deneyim" data-en="Experience">Experience</a>
+      <a href="#contact" data-tr="İletişim"   data-en="Contact">Contact</a>
+      <button class="lang-btn" id="langToggle">TR</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting" data-tr="Merhaba, ben" data-en="Hey, I'm">Hey, I'm</p>
+      <h1 class="hero-name">Muhammed<br /><span class="accent">Korkmaz</span></h1>
+      <p class="hero-role mono" data-tr="Bilgisayar Mühendisliği Öğrencisi &amp; Yazılım Geliştirici" data-en="Computer Engineering Student &amp; Software Developer">Computer Engineering Student &amp; Software Developer</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary" data-tr="İletişime Geç" data-en="Get in Touch">Get in Touch</a>
+        <a href="cv.pdf" download class="btn btn-outline" data-tr="CV İndir" data-en="Download CV">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-decoration" aria-hidden="true">
+      <div class="circle c1"></div>
+      <div class="circle c2"></div>
+      <div class="grid-dots"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title" data-tr="Hakkımda" data-en="About Me">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-tr="Gebze Teknik Üniversitesi'nde Bilgisayar Mühendisliği okuyan 3. sınıf öğrencisiyim. Algoritmalar, sistem programlama ve yazılım mühendisliği üzerine güçlü bir teorik temelim var."
+             data-en="I'm a 3rd-year Computer Engineering student at Gebze Technical University. I have a strong theoretical foundation in algorithms, systems programming, and software engineering.">
+            I'm a 3rd-year Computer Engineering student at Gebze Technical University. I have a strong theoretical foundation in algorithms, systems programming, and software engineering.
+          </p>
+          <p data-tr="Insider'da yazılım mühendisliği stajı yaparak profesyonel deneyim kazandım; dahili araçlar geliştirdim, kod incelemeleri yaptım ve çapraz fonksiyonlu takımlarla çalıştım."
+             data-en="I gained professional experience through a software engineering internship at Insider, where I worked on internal tooling, code reviews, and collaborated across teams in an agile environment.">
+            I gained professional experience through a software engineering internship at Insider, where I worked on internal tooling, code reviews, and collaborated across teams in an agile environment.
+          </p>
+        </div>
+        <div class="about-meta">
+          <div class="meta-item">
+            <span class="meta-label mono" data-tr="Konum" data-en="Location">Location</span>
+            <span data-tr="İstanbul, Türkiye" data-en="Istanbul, Turkey">Istanbul, Turkey</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label mono" data-tr="Üniversite" data-en="University">University</span>
+            <span>Gebze Technical University</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label mono" data-tr="E-posta" data-en="Email">Email</span>
+            <a href="mailto:muhammedkorkmaz4043@gmail.com">muhammedkorkmaz4043@gmail.com</a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label mono" data-tr="Durum" data-en="Status">Status</span>
+            <span class="badge" data-tr="Staj Arıyor" data-en="Open to Internships">Open to Internships</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <h2 class="section-title" data-tr="Beceriler" data-en="Skills">Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3 class="skill-cat mono" data-tr="Diller" data-en="Languages">Languages</h3>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">Verilog</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat mono" data-tr="Araçlar & Altyapı" data-en="Tools &amp; Infra">Tools &amp; Infra</h3>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Docker</span>
+            <span class="tag">FPGA</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat mono" data-tr="Kavramlar" data-en="Concepts">Concepts</h3>
+          <div class="tags">
+            <span class="tag">OOP</span>
+            <span class="tag" data-tr="Algoritma Tasarımı" data-en="Algorithm Design">Algorithm Design</span>
+            <span class="tag" data-tr="Yazılım Mühendisliği" data-en="Software Engineering">Software Engineering</span>
+            <span class="tag">Agile</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-cat mono" data-tr="Soft Beceriler" data-en="Soft Skills">Soft Skills</h3>
+          <div class="tags">
+            <span class="tag" data-tr="Takım Çalışması" data-en="Teamwork">Teamwork</span>
+            <span class="tag" data-tr="İletişim" data-en="Communication">Communication</span>
+            <span class="tag" data-tr="Problem Çözme" data-en="Problem Solving">Problem Solving</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title" data-tr="Deneyim & Eğitim" data-en="Experience &amp; Education">Experience &amp; Education</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot accent-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <h3 data-tr="Yazılım Mühendisliği Stajyeri" data-en="Software Engineering Intern">Software Engineering Intern</h3>
+              <span class="tl-company">Insider</span>
+            </div>
+            <span class="tl-date mono">Jul 2025 – Aug 2025 · Istanbul</span>
+            <p data-tr="Dahili araçların geliştirilmesi ve test edilmesine katkıda bulundum. Git, kod incelemeleri, API araçları ve çevik metodoloji ile çalıştım. Web teknolojileri ve ürün analitik sistemleri konusunda hands-on deneyim kazandım."
+               data-en="Assisted in development and testing of internal tools for engineering and customer success teams. Worked with Git, code reviews, API tools, and agile workflows. Gained hands-on experience with web technologies and product analytics systems.">
+              Assisted in development and testing of internal tools for engineering and customer success teams. Worked with Git, code reviews, API tools, and agile workflows. Gained hands-on experience with web technologies and product analytics systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <h3 data-tr="Bilgisayar Mühendisliği Lisans" data-en="B.Sc. Computer Engineering">B.Sc. Computer Engineering</h3>
+              <span class="tl-company">Gebze Technical University</span>
+            </div>
+            <span class="tl-date mono">2022 – <span data-tr="Devam Ediyor" data-en="Present">Present</span></span>
+            <p data-tr="Programlama, algoritmalar, veri yapıları, işletim sistemleri, veritabanı sistemleri, dijital mantık tasarımı ve web/backend geliştirme üzerine eğitim."
+               data-en="Coursework in programming, algorithms, data structures, operating systems, database systems, digital logic design, and web/backend development.">
+              Coursework in programming, algorithms, data structures, operating systems, database systems, digital logic design, and web/backend development.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <h3 data-tr="SUI Blockchain Workshop" data-en="SUI Blockchain Workshop">SUI Blockchain Workshop</h3>
+              <span class="tl-company">Sui Turkiye Training Standards Board</span>
+            </div>
+            <span class="tl-date mono">Dec 2025</span>
+            <p data-tr="Dağıtık defter teknolojisi, merkezsizleştirme, konsensüs mekanizmaları, akıllı sözleşmeler ve blockchain tabanlı uygulamalar üzerine workshop."
+               data-en="Workshop covering distributed ledger technology, decentralization, consensus mechanisms, smart contracts, and blockchain-based applications.">
+              Workshop covering distributed ledger technology, decentralization, consensus mechanisms, smart contracts, and blockchain-based applications.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark" id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title" data-tr="İletişim" data-en="Contact">Contact</h2>
+      <p class="contact-sub" data-tr="Bir fırsatı tartışmak ya da sadece merhaba demek için ulaşabilirsiniz." data-en="Feel free to reach out — whether it's about an opportunity or just to say hello.">Feel free to reach out — whether it's about an opportunity or just to say hello.</p>
+      <div class="contact-links">
+        <a href="mailto:muhammedkorkmaz4043@gmail.com" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>muhammedkorkmaz4043@gmail.com</span>
+        </a>
+        <a href="https://github.com/muhammedkorkmaz" target="_blank" rel="noopener" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>github.com/muhammedkorkmaz</span>
+        </a>
+        <a href="tel:+905467471573" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3 1.13h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 8 8l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17v-.08z"/></svg>
+          <span>+90 546 747 15 73</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="mono" data-tr="Muhammed Korkmaz tarafından yapıldı · 2025" data-en="Built by Muhammed Korkmaz · 2025">Built by Muhammed Korkmaz · 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
